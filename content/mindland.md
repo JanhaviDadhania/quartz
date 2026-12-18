@@ -34,4 +34,5 @@ Ethal and Prutha are not blind. They are just being practical. They know they ha
 - [[characters/Prutha|Prutha]]
 - [[characters/Wise Man|Wise Man]]
 - [[organisation-of-mindland|Organisation of Mindland]]
+- [[mind-strings|Mind Strings (M String)]]
 - [[characters/index|Characters]]

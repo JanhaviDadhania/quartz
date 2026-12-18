@@ -41,6 +41,7 @@ Use [[mindland|Mindland]] as the main page for the advanced civilization the sto
 Child pages:
 
 - [[organisation-of-mindland|Organisation of Mindland]]
+- [[mind-strings|Mind Strings (M String)]]
 
 ## Characters
 

@@ -1,13 +1,13 @@
 ---
 title: Prutha
-description: Scientist from Earth, broadly capable, deciding where to invest her time.
+description: Scientist from Mindland whose mind string is dynamis, the rare power to choose her own power.
 tags:
   - character
 ---
 
 # Prutha
 
-Prutha is a scientist from Earth.
+Prutha is a scientist from [[mindland|Mindland]]. She is a person from Mindland. Unlike [[characters/Ethal|Ethal]], she is considered an almost ordinary person. She is smarter than Ethal. Ethal was the best scientist on Earth. Their paths will collide the way Mr. Spock's and Captain Kirk's do.
 
 ## On Living Fully
 
@@ -18,9 +18,9 @@ Prutha is a scientist from Earth.
 
 ## The Realisation
 
-Just a few years ago, Prutha had a realisation: she could be good at everything and anything she puts her time into. She now needs to decide what is important enough to put time into.
+Mindlanders have [[mind-strings|mind strings]]. Her mind string is **dynamis**: she can choose her power, and the person connected to her will lose it. It is rare. Mind strings are usually hard-coded into Mindlanders when they are born.
 
-That question stayed the same even after Mindland saved Earthers. *What do I invest in?*
+Prutha now has to choose what she wants to develop, and also search for the person she is connected to through her mind string.
 
 ## Role in the Story
 
@@ -28,8 +28,9 @@ To define.
 
 ## Relationships
 
-- Connected to [[human-civilization|human civilization]].
-- Scientific counterpart or colleague of [[characters/Ethal|Ethal]].
+- From [[mindland|Mindland]].
+- Her path will collide with [[characters/Ethal|Ethal]]'s, Spock-and-Kirk style.
+- Connected through her [[mind-strings|mind string]] to someone not yet found.
 
 ## Timeline
 
@@ -41,4 +42,6 @@ To define.
 - What field of science does Prutha work in?
 - What does Prutha believe that differs from Ethal?
 - What discovery or choice defines Prutha's path?
-- What does she ultimately decide to invest in after Mindland?
+- What power does she choose to develop?
+- Who is the person connected to her through her mind string?
+- Idea in progress: two more characters, one girl and one boy, to get both the Spock/Kirk angle and a girl-girl angle.
