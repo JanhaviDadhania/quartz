@@ -11,7 +11,7 @@ Wise Man is a character from [[mindland|Mindland]].
 
 ## The Challenge
 
-Wise Man tells Ethal: if he can find the answer to this question, he can come and join the fancy science lab.
+Wise Man tells [[characters/Ethal|Ethal]]: if he can find the answer to this question, he can come and join the fancy science lab.
 
 > **What is the use of politics in the perfect society?**
 

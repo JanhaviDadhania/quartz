@@ -21,6 +21,7 @@ This is a wiki for the high fantasy novel I am writing. The story starts with [[
 - [[commonplace-book|Commonplace Book]]
 - [[stories/index|Stories]]
 - [[arc/index|Arc]]
+- [[timeline|Timeline]]
 - [[the-blast-day|The Blast Day]]
 - [[tellers-grey-man|Tellers — Grey Man]]
 - [[dreamcase|Dreamcase]]
@@ -52,6 +53,7 @@ Current character pages:
 - [[characters/Etha|Etha]]
 - [[characters/Ethal|Ethal]]
 - [[characters/Prutha|Prutha]]
+- [[characters/Racazar|Racazar]]
 - [[characters/Wise Man|Wise Man]]
 
 ## Stories
@@ -62,6 +64,10 @@ Written episodes of the novel.
 
 ## Events
 
+See the [[timeline|Timeline]] for everything known so far, in order.
+
+- [[first-contact|First Contact]]
+- [[m31|M31]]
 - [[the-blast-day|The Blast Day]]
 
 ## Institutions and Groups

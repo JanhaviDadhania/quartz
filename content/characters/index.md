@@ -12,7 +12,7 @@ tags:
 
 This is the main character index. Keep this page alphabetical, then use each character page for biography, role, relationships, timeline, and open questions.
 
-Jump by letter: [[#D|D]] | [[#E|E]] | [[#P|P]] | [[#W|W]]
+Jump by letter: [[#D|D]] | [[#E|E]] | [[#P|P]] | [[#R|R]] | [[#W|W]]
 
 ## D
 
@@ -26,6 +26,10 @@ Jump by letter: [[#D|D]] | [[#E|E]] | [[#P|P]] | [[#W|W]]
 ## P
 
 - [[characters/Prutha|Prutha]]
+
+## R
+
+- [[characters/Racazar|Racazar]]
 
 ## W
 

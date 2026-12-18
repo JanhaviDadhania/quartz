@@ -1,6 +1,6 @@
 ---
 title: Pilot
-description: Ethal, high scientist of the MatterLand, packs for Mars three days before a galaxy-collapsing explosion — and finds his science failing him.
+description: Ethal, high scientist of the MatterLand, packs for Mars as M31 threatens to wipe out the solar system — and finds his science failing him.
 tags:
   - stories
 ---
@@ -88,6 +88,13 @@ So he decides he needed a change of place., and booked a seat in upcoming space 
 *ethal on mars*
 
 ---
+
+## In This Episode
+
+- **Characters:** [[characters/Ethal|Ethal]] · [[characters/Etha|Etha]] and [[characters/Racazar|Racazar]] (in the myth)
+- **Places:** [[human-civilization|Earth]] · Mars · [[mindland|Mindland]]
+- **Events:** [[first-contact|First Contact]] · [[m31|M31]]
+- **Comes before:** [[the-blast-day|The Blast Day]] · see the [[timeline|Timeline]]
 
 ## References
 
