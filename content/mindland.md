@@ -17,21 +17,21 @@ Mindland did not disagree with Matterland. They were simply operating on the pow
 
 Saving Earth was just one tiny task Mindland did, mainly as a charity. Mindland was in a race with other advanced civilizations and had no time to care deeply or be friends with Earth.
 
-Mindlanders didn't hate Earthers. They were just a little too busy. And Earth was so far behind technologically that there was nothing Earthers could offer to help — or at least, that is how it seems at present, even to Ethal and Prutha.
+Mindlanders didn't hate Earthers. They were just a little too busy. And Earth was so far behind technologically that there was nothing Earthers could offer to help — or at least, that is how it seems at present, even to Ethal.
 
 They are hopeful, though.
 
 ## The Race
 
-While Mindland races with other advanced civilizations, Earthers like [[characters/Ethal|Ethal]] and [[characters/Prutha|Prutha]] race to reach the level of Mindlanders.
+While Mindland races with other advanced civilizations, Earthers like [[characters/Ethal|Ethal]] race to reach the level of Mindlanders.
 
-Ethal and Prutha are not blind. They are just being practical. They know they have to take the first step to reach where they want to be. There is no shame in that. You put all you have into that step, right now.
+Ethal is not blind. He is just being practical. He knows he has to take the first step to reach where he wants to be. There is no shame in that. You put all you have into that step, right now.
 
 ## Related Pages
 
 - [[human-civilization|Human Civilization]]
 - [[characters/Ethal|Ethal]]
-- [[characters/Prutha|Prutha]]
+- [[characters/Prutha|Prutha]], a scientist from Mindland
 - [[characters/Wise Man|Wise Man]]
 - [[organisation-of-mindland|Organisation of Mindland]]
 - [[mind-strings|Mind Strings (M String)]]

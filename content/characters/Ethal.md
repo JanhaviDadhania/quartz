@@ -34,7 +34,7 @@ To define.
 ## Relationships
 
 - Connected to [[human-civilization|human civilization]].
-- Scientific counterpart or colleague of [[characters/Prutha|Prutha]].
+- His path will collide with [[characters/Prutha|Prutha]]'s (a scientist from [[mindland|Mindland]]), Spock-and-Kirk style.
 - Challenged by [[characters/Wise Man|Wise Man]] from Mindland: *what is the use of politics in the perfect society?*
 
 ## Timeline

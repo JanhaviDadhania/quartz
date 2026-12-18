@@ -34,8 +34,8 @@ To define.
 
 ## Timeline
 
-- Starts in the advanced stage of [[human-civilization|human civilization]].
-- Like Ethal, is in a race to reach the level of [[mindland|Mindland]].
+- Born in [[mindland|Mindland]] with a rare mind string (dynamis).
+- Now has to choose what power to develop, and find the person she is connected to.
 
 ## Open Questions
 
