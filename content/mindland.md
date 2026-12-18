@@ -21,6 +21,8 @@ Mindlanders didn't hate Earthers. They were just a little too busy. And Earth wa
 
 They are hopeful, though.
 
+Mindland's [[first-contact|first contact]] with Earth was by radio: a warning that [[m31|M31]] was exploding, and an offer to help Earthers escape.
+
 ## The Race
 
 While Mindland races with other advanced civilizations, Earthers like [[characters/Ethal|Ethal]] and [[characters/Prutha|Prutha]] race to reach the level of Mindlanders.
@@ -34,4 +36,6 @@ Ethal and Prutha are not blind. They are just being practical. They know they ha
 - [[characters/Prutha|Prutha]]
 - [[characters/Wise Man|Wise Man]]
 - [[organisation-of-mindland|Organisation of Mindland]]
+- [[first-contact|First Contact]]
+- [[the-blast-day|The Blast Day]]
 - [[characters/index|Characters]]

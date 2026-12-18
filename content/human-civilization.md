@@ -29,13 +29,14 @@ Humans now populate both **Earth** and **Mars**. The **Moon** serves as:
 - [[characters/Ethal|Ethal]] is a scientist from Earth.
 - [[characters/Prutha|Prutha]] is a scientist from Earth.
 - The opening civilization feels scientifically advanced, established, and capable of producing major discoveries.
+- Humanity's high science teams advise the government. See [[organisation-of-human-civilisation|Organisation of Human Civilisation]].
+- What moves the story out of this starting condition: [[m31|M31]] is exploding, and [[mindland|Mindland]] makes [[first-contact|First Contact]] to offer escape. ([[stories/pilot|Pilot]])
 
 ## To Define
 
 - What makes this civilization advanced beyond tools and space settlement?
 - What scientific institutions or systems shape Ethal and Prutha?
 - What does ordinary life look like at this stage?
-- What problem, discovery, or pressure moves the story out of this starting condition?
 
 ## Related Pages
 
@@ -44,3 +45,6 @@ Humans now populate both **Earth** and **Mars**. The **Moon** serves as:
 - [[mindland|Mindland]]
 - [[organisation-of-human-civilisation|Organisation of Human Civilisation]]
 - [[commonplace-book|Commonplace Book]]
+- [[first-contact|First Contact]]
+- [[m31|M31]]
+- [[timeline|Timeline]]
