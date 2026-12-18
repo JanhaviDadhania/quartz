@@ -20,7 +20,6 @@ Known events, in story order. Dates are relative unless the text gives one. Each
 ## The Advanced Age
 
 - Humans live on Earth and Mars. The Moon is a fuelling station, a mine, and a site for dangerous experiments. ([[human-civilization|Human Civilization]])
-- [[characters/Prutha|Prutha]] realises she could be good at anything she puts her time into. Now she has to choose.
 - June 3: Earth's SETI telescopes start receiving Mindland's signals. Weeks later, the high science teams agree it is [[first-contact|First Contact]].
 - After about a week of deciphering: *M31 is exploding. We are offering you the solution to escape.* ([[first-contact|First Contact]])
 - The high science teams suspect deception, because their data shows [[m31|M31]] as normal. Slowly, M31 begins to change in unpredictable ways. ([[first-contact|First Contact]])
@@ -32,8 +31,7 @@ Known events, in story order. Dates are relative unless the text gives one. Each
 
 ## After the Saving
 
-- Earthers like Ethal and Prutha race to reach the level of [[mindland|Mindland]].
-- Prutha's question stays the same: *what do I invest in?* ([[characters/Prutha|Prutha]])
+- Earthers like Ethal race to reach the level of [[mindland|Mindland]].
 - Long after the saving, Tellers from both lands, long since driven from power, meet by accident. They come to accept that Mindland and human civilization were once connected, and their quest for the truth begins. ([[tellers-grey-man|Tellers — Grey Man]])
 
 ## Undated

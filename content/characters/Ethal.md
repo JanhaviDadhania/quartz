@@ -51,8 +51,8 @@ Point-of-view character of the [[stories/pilot|Pilot]]. Wider role: to define.
 
 ## Relationships
 
-- Connected to [[human-civilization|human civilization]].
 - Named after [[characters/Etha|Etha]], the almighty god.
+- Connected to [[human-civilization|human civilization]].
 - Scientific counterpart or colleague of [[characters/Prutha|Prutha]].
 - Challenged by [[characters/Wise Man|Wise Man]] from Mindland: *what is the use of politics in the perfect society?*
 - Resents [[mindland|Mindland]] for knowing what his science cannot, and for offering to save Earth. ([[stories/pilot|Pilot]])

@@ -32,10 +32,10 @@ Ethal and Prutha are not blind. They are just being practical. They know they ha
 ## Related Pages
 
 - [[human-civilization|Human Civilization]]
+- [[first-contact|First Contact]]
+- [[the-blast-day|The Blast Day]]
 - [[characters/Ethal|Ethal]]
 - [[characters/Prutha|Prutha]]
 - [[characters/Wise Man|Wise Man]]
 - [[organisation-of-mindland|Organisation of Mindland]]
-- [[first-contact|First Contact]]
-- [[the-blast-day|The Blast Day]]
 - [[characters/index|Characters]]
