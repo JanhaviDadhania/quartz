@@ -11,7 +11,7 @@ tags:
 
 Welcome to Epic Fantasy Wiki.
 
-This is a wiki for the high fantasy novel I am writing. The story starts with [[human-civilization|human civilization]] in a very advanced stage. [[characters/Ethal|Ethal]] and [[characters/Prutha|Prutha]] are two scientists from Earth. Other characters in the story include [[characters/Etha|Etha]], [[characters/Wise Man|Wise Man]], and [[characters/Dog|Dog]].
+This is a wiki for the high fantasy novel I am writing. The story starts with [[human-civilization|human civilization]] in a very advanced stage. [[characters/Ethal|Ethal]] is the best scientist on Earth, and [[characters/Prutha|Prutha]] is a scientist from [[mindland|Mindland]]. Other characters in the story include [[characters/Etha|Etha]], [[characters/Wise Man|Wise Man]], and [[characters/Dog|Dog]].
 
 ## Start Here
 
@@ -41,6 +41,7 @@ Use [[mindland|Mindland]] as the main page for the advanced civilization the sto
 Child pages:
 
 - [[organisation-of-mindland|Organisation of Mindland]]
+- [[mind-strings|Mind Strings (M String)]]
 
 ## Characters
 

@@ -27,13 +27,12 @@ Humans now populate both **Earth** and **Mars**. The **Moon** serves as:
 ## Known Details
 
 - [[characters/Ethal|Ethal]] is a scientist from Earth.
-- [[characters/Prutha|Prutha]] is a scientist from Earth.
 - The opening civilization feels scientifically advanced, established, and capable of producing major discoveries.
 
 ## To Define
 
 - What makes this civilization advanced beyond tools and space settlement?
-- What scientific institutions or systems shape Ethal and Prutha?
+- What scientific institutions or systems shape Ethal?
 - What does ordinary life look like at this stage?
 - What problem, discovery, or pressure moves the story out of this starting condition?
 
